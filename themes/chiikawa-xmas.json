@@ -1,0 +1,57 @@
+{
+  "id": "chiikawa-xmas",
+  "label": "Chiikawa Christmas",
+  "mode": "light",
+  "seeds": {
+    "background": "#FBF6F5",
+    "foreground": "#2A1E24",
+    "primary": "#B82E3A",
+    "primaryForeground": "#FFFDFD",
+    "codeForeground": "#1B6644",
+    "sidebar": "#F3ECEA",
+    "card": "#FFFFFF",
+    "homeGlow": "#E69AA836",
+    "border": "#7A4C5222",
+    "cardBorder": "#7A4C522C",
+    "link": "#9C2738",
+    "success": "#1B6644",
+    "warning": "#9A5B10",
+    "error": "#B82E3A",
+    "sidebarStrong": "#E9DFDC",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#7A4C5244",
+    "cardBorderStrong": "#7A4C5258"
+  },
+  "syntax": {
+    "comment": "#78656C",
+    "punctuation": "#5C4A51",
+    "property": "#1B6644",
+    "deleted": "#B82E3A",
+    "inserted": "#1B6644",
+    "tag": "#B82E3A",
+    "constant": "#9A5B10",
+    "number": "#9A5B10",
+    "string": "#1B6644",
+    "attrName": "#5B4B9A",
+    "builtin": "#1A6272",
+    "operator": "#6F545E",
+    "variable": "#2A1E24",
+    "attrValue": "#1B6644",
+    "keyword": "#B82E3A",
+    "function": "#5B4B9A",
+    "className": "#8C4B16",
+    "regex": "#A62D54"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/chiikawa-xmas-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chiikawa-xmas-chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
